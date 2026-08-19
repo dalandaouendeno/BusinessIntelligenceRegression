@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T11:06:05Z",
+  "_captured_run_id": "r_3ef0e766ad4547d091750cf1fc7ac0cd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote airfoil (30 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 30 observations printed, 6 variables",
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC PRINT completed: 9 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

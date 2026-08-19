@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_airfoil_regression",
+  "source_file": "regression.sas",
+  "source_blob_sha": "e79efcb736806c1e1e70f43b457372cad50a52cd",
+  "source_commit": "db77d77fa1e914efb903259fcb972e57e176e16e",
+  "notes": "Author's script imports an Airfoil.xlsx from a UNCC Apporto VDI network share (not present in the repo); substituted with 30 inline DATALINES rows shaped like the public NASA/UCI airfoil self-noise dataset columns (frequency, angle, chord_length, velocity, thickness, sound_level). Fixed several mechanical typos (samprate= 0.7out=sample, thenoutput, plotr.*p., missing trailing run;) and dropped NORMALPLOT as a PROC UNIVARIATE statement option, which is not documented in the SAS 9.4 Procedures Guide (NORMAL/PLOTS are the documented equivalents) -- confirmed as a script-side invalid construct, not a Jenner bug. Kept the 70:30 PROC SURVEYSELECT split, PROC UNIVARIATE, PROC REG with TOL/VIF/COLLIN, and the author's hardcoded-coefficient manual prediction (y_bar / Predicted_err) on the test set unchanged."
+}
